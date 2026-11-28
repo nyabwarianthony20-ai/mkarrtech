@@ -1,0 +1,9 @@
+<svg viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="80" height="80" rx="18" fill="#FFFFFF" />
+  <path d="M17 55V27.5C17 27.0376 17.3706 26.6667 17.8333 26.6667H22C22.2762 26.6667 22.5357 26.8008 22.6953 27.026L39.1667 50.1667C39.5749 50.7439 40.4251 50.7439 40.8333 50.1667L57.3047 27.026C57.4643 26.8008 57.7238 26.6667 58 26.6667H62.1667C62.6294 26.6667 63 27.0376 63 27.5V55" stroke="#101C35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M28.3 55V39.7L39 50.8" stroke="#06B6D4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M51.7 55V39.7L41 50.8" stroke="#06B6D4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="40" cy="50.5" r="4" fill="#06B6D4" />
+  <text x="100" y="40" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="800" fill="#101C35">MKARR<tspan fill="#2563EB">TECH</tspan></text>
+  <text x="100" y="60" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#334155">SMART TECHNOLOGY. RELIABLE SOLUTIONS.</text>
+</svg>
