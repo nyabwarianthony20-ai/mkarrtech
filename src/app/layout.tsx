@@ -49,9 +49,6 @@ export const metadata: Metadata = {
     title: `${siteConfig.name} — Smart Technology. Reliable Solutions.`,
     description: siteConfig.description,
   },
-  icons: {
-    icon: "/icon.svg",
-  },
   robots: {
     index: true,
     follow: true,
