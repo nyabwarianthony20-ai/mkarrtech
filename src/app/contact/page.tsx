@@ -89,8 +89,11 @@ export default function ContactPage() {
                   <MapPin className="size-5" aria-hidden="true" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-wide text-slate">Location</p>
+                  <p className="text-xs font-semibold uppercase tracking-wide text-slate">Headquarters</p>
                   <p className="mt-0.5 text-sm font-semibold text-navy">{siteConfig.contact.address}</p>
+                  <p className="mt-1 text-sm text-slate">
+                    Branches: {siteConfig.contact.branches.join(" · ")}
+                  </p>
                 </div>
               </div>
 

@@ -37,7 +37,7 @@ const values = [
 ];
 
 export default function AboutPage() {
-  const { ceo, manager } = siteConfig.team;
+  const { ceo, manager, members } = siteConfig.team;
 
   return (
     <>
@@ -187,6 +187,34 @@ export default function AboutPage() {
                   clients to ensure every engagement is delivered smoothly and professionally.
                 </p>
               </div>
+            </div>
+          </div>
+
+          <div className="mt-14">
+            <h3 className="text-center text-sm font-semibold uppercase tracking-wider text-slate">
+              Our Team
+            </h3>
+            <div className="mt-8 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+              {members.map((member) => (
+                <div
+                  key={member.name}
+                  className="overflow-hidden rounded-2xl border border-hairline bg-white shadow-sm"
+                >
+                  <div className="relative aspect-[4/3] w-full bg-navy">
+                    <Image
+                      src={member.image}
+                      alt={`${member.name}, ${member.role} at MKARR TECH`}
+                      fill
+                      className="object-cover object-top"
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    />
+                  </div>
+                  <div className="p-7">
+                    <h4 className="text-lg font-extrabold text-navy">{member.name}</h4>
+                    <p className="mt-1 text-sm font-semibold text-electric">{member.role}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>

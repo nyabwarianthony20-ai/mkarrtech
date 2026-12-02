@@ -10,7 +10,8 @@ export const siteConfig = {
     phone: "+231 88 676 7416",
     phoneSecondary: "+231 77 713 7435",
     whatsapp: "231886767416", // digits only, with country code, for wa.me links
-    address: "Monrovia, Liberia", // PLACEHOLDER — confirm official business location
+    address: "Parluken City, Grand Kru County, Liberia",
+    branches: ["Sinoe County", "River Gee County"],
     hours: "Monday – Friday, 8:00 AM – 5:00 PM", // PLACEHOLDER — confirm operating hours
   },
   social: {
@@ -38,6 +39,23 @@ export const siteConfig = {
       image: "/images/team/eric-morris.jpg",
       credentials: [] as string[],
     },
+    members: [
+      {
+        name: "Jeremiah David Chea Jr.",
+        role: "Sales Manager / Electrical Engineer",
+        image: "/images/team/jeremiah-chea.jpg",
+      },
+      {
+        name: "Charles Ponney",
+        role: "Wireless Network Engineer / Network Administrator",
+        image: "/images/team/charles-ponney.jpg",
+      },
+      {
+        name: "Eric Porte",
+        role: "Server Administrator / ICT Support Specialist",
+        image: "/images/team/eric-porte.jpg",
+      },
+    ],
   },
 } as const;
 

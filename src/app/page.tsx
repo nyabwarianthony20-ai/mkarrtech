@@ -16,7 +16,8 @@ import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { ServiceCard } from "@/components/shared/service-card";
 import { CTASection } from "@/components/shared/cta-section";
-import { NetworkVisual } from "@/components/shared/network-visual";
+import { HeroSlideshow } from "@/components/shared/hero-slideshow";
+import { ClientsPartners } from "@/components/shared/clients-partners";
 import { services } from "@/lib/services-data";
 
 export const metadata: Metadata = {
@@ -128,7 +129,7 @@ export default function HomePage() {
               </Button>
             </div>
           </div>
-          <NetworkVisual />
+          <HeroSlideshow />
         </div>
       </section>
 
@@ -209,6 +210,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ClientsPartners />
 
       {/* Our approach */}
       <section className="relative overflow-hidden bg-navy py-20 sm:py-24">
