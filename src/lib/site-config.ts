@@ -17,7 +17,7 @@ export const siteConfig = {
   social: {
     // PLACEHOLDERS — add verified social profile URLs when available, or remove unused entries.
     linkedin: "",
-    facebook: "",
+    facebook: "https://www.facebook.com/mkarrtech",
     twitter: "",
     instagram: "",
   },
@@ -65,5 +65,6 @@ export const navLinks = [
   { href: "/services", label: "Services" },
   { href: "/products", label: "Products" },
   { href: "/industries", label: "Industries" },
+  { href: "/gallery", label: "Our Work" },
   { href: "/contact", label: "Contact" },
 ] as const;

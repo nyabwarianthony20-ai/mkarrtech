@@ -20,7 +20,7 @@ export default function IndustriesPage() {
         title="Technology Support for Every Kind of Organization"
         description="Whatever sector you operate in, reliable technology can help you work more efficiently and securely. Here's how we can support you."
         image="/images/photos/corporate-office.jpg"
-        imageAlt="A modern office space"
+        imageAlt="A team of corporate professionals in a meeting"
       />
 
       <section className="bg-background py-20 sm:py-24">

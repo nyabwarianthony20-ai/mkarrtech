@@ -23,7 +23,7 @@ export const industries: Industry[] = [
       "Affordable IT support without the cost of an in-house team",
     ],
     image: "/images/photos/small-business.jpg",
-    imageAlt: "A small business owner using a point-of-sale system",
+    imageAlt: "A small business owner in his shop",
   },
   {
     slug: "corporate-organizations",
@@ -37,7 +37,7 @@ export const industries: Industry[] = [
       "Custom software to streamline internal processes",
     ],
     image: "/images/photos/corporate-office.jpg",
-    imageAlt: "A modern corporate office interior",
+    imageAlt: "A team of corporate professionals in a meeting",
   },
   {
     slug: "educational-institutions",
@@ -51,7 +51,7 @@ export const industries: Industry[] = [
       "Technology training for staff and students",
     ],
     image: "/images/photos/education-tech.jpg",
-    imageAlt: "An empty classroom set up for learning",
+    imageAlt: "A teacher working on a laptop at the front of her classroom",
   },
   {
     slug: "nonprofits",
@@ -79,6 +79,6 @@ export const industries: Industry[] = [
       "Fair, practical recommendations without upselling",
     ],
     image: "/images/photos/individual-user.jpg",
-    imageAlt: "Two people having a friendly consultation over a laptop",
+    imageAlt: "Two friends looking at a laptop together outdoors",
   },
 ];
